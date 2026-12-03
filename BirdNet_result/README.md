@@ -12,9 +12,9 @@ trained; routine use must not train, tune, or alter any model weights.
 
 ## Contents
 
-1. [BirdNET-V1 base-model release](https://github.com/ejacobs5000/automated-ecology/releases/tag/birdnet-v1-base)
+1. [BirdNET-V1 base-model release](https://github.com/ejacobs5000/Final-Automated-Ecology/releases/tag/birdnet-v1-base)
    — exact frozen 987-class BirdNET-V1 snapshot required for inference;
-   download its asset while signed in to a GitHub account with repository access.
+   download its asset from the public release.
 2. `artifacts/append20_head.pt` — trained 20-class appended head and its
    metadata.
 3. `results/all_scores/` — delivered raw scores for 30 unlabeled 60-second
@@ -30,9 +30,9 @@ trained; routine use must not train, tune, or alter any model weights.
    raw-to-score demo launchers.
 
 The frozen base is published as a separate GitHub Release asset so the
-repository remains lightweight. Collaborators with repository access download
-it once from the signed-in GitHub Release page, place it in `artifacts/`, and
-pair it with the included `append20_head.pt` to run the complete fixed
+repository remains lightweight. Download it once from the public GitHub
+Release page, place it in `artifacts/`, and pair it with the included
+`append20_head.pt` to run the complete fixed
 1,007-output model: 987 original BirdNET outputs plus 20 appended pilot
 outputs. See [`artifacts/MODEL_SETUP.md`](artifacts/MODEL_SETUP.md). Raw audio
 is not committed.
@@ -48,9 +48,8 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Open the [BirdNET-V1 base-model Release](https://github.com/ejacobs5000/automated-ecology/releases/tag/birdnet-v1-base)
-while signed in to a GitHub account with access to this repository. Download
-`BirdNET_Soundscape_Model.pkl` from **Assets**, then place it at
+Open the [BirdNET-V1 base-model Release](https://github.com/ejacobs5000/Final-Automated-Ecology/releases/tag/birdnet-v1-base).
+Download `BirdNET_Soundscape_Model.pkl` from **Assets**, then place it at
 `artifacts/BirdNET_Soundscape_Model.pkl` and verify it before inference:
 
 ```bash

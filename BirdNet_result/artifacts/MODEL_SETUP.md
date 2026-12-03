@@ -4,11 +4,10 @@
 appended classifier head and requires the exact frozen 987-class BirdNET-V1
 base snapshot to run.
 
-While signed in to a GitHub account with access to this repository, download
-the base snapshot from the versioned GitHub Release page:
+Download the base snapshot from the versioned GitHub Release page:
 
 ```text
-https://github.com/ejacobs5000/automated-ecology/releases/tag/birdnet-v1-base
+https://github.com/ejacobs5000/Final-Automated-Ecology/releases/tag/birdnet-v1-base
 ```
 
 Place the downloaded file at:
